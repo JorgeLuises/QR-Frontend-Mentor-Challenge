@@ -1,0 +1,66 @@
+body, html {
+    background-color: hsl(212, 45%, 89%);
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Outfit', sans-serif;
+}
+
+ /* Responsive key: use Flexbox to center the card both horizontally and vertically
+    and rely on viewport height for vertical centering. This keeps the layout
+    centered across screen sizes without media queries. */
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background-color: white;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 320px;
+    box-shadow: 0 25px 35px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+.image-container {
+    /* Responsive key: padding provides consistent spacing inside the card; image
+       will scale to the card width below. */
+    padding: 16px;
+}
+
+.text-container {
+    padding: 0 20px 24px;
+}
+
+img {
+    /* Responsive key: make images fluid so they always fit the card width. This
+       avoids the need for media queries for most sizes. */
+    width: 100%;
+    border-radius: 10px;
+}
+
+h2 {
+    color: hsl(218, 44%, 22%);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+p {
+    color: hsl(216, 15%, 48%);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+}
